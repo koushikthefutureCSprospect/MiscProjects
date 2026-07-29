@@ -1,4 +1,9 @@
+import os
+from dotenv import load_dotenv
 import discord 
+
+load_dotenv()
+TOKEN = os.getenv("DISCORD_TOKEN")
 
 class Client(discord.Client):
     async def on_ready(self):
@@ -33,4 +38,4 @@ intents.message_content = True
 
 
 client = Client(intents=intents)
-client.run() # Add your own client ID         
+client.run(TOKEN) #Add your own Client ID         
