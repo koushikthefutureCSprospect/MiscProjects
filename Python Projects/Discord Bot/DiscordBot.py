@@ -33,4 +33,4 @@ intents.message_content = True
 
 
 client = Client(intents=intents)
-client.run('MTUzMTY4NTIzNjI3NzI1MjI3Nw.GXBdNF.OzIA0YbUBAQZr2icOZbGvF5YM-SRirkqZSPCsQ')         
+client.run() # Add your own client ID         
