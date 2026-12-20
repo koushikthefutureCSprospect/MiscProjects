@@ -34,7 +34,7 @@ const char* WIFI_PASS = "EXadmiNthr33";
 
 // ---------------- Google Sheets ----------------
 // Paste the Web app URL you get when you deploy the Apps Script
-const char* SHEETS_URL = "https://script.google.com/macros/s/AKfycbzVTaJCVWxkwYrToOOxXp3hWWqPYtvLx1EZ6V_3w67RjkSFWLPVpZsWIHZWTyyWRNsRlA/exec";
+const char* SHEETS_URL = "https://script.google.com/u/0/home/projects/1O28_lZMRkv6mJazE27stgQXr5t1KolnL432MQsIVH8pDBKPqLyyuR8qt/edit";
 const char* SHEETS_KEY = "koushik-vape-project";   // must match KEY in the Apps Script
 const char* DEVICE_ID  = "washroom-1";                       // one tab per detector in the sheet
 const unsigned long UPLOAD_MS = 30000;                       // send a batch every 30 s
